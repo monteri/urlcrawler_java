@@ -114,6 +114,8 @@ crawl-content/
 *.pdf
 *.json
 *.xml
+# Exception: pom.xml should be tracked
+!pom.xml
 
 # H2 Database files
 *.mv.db
